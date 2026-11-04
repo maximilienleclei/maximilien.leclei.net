@@ -1,5 +1,3 @@
-# sup fam?
-
 Hey! I'm Max. I was raised near Paris, and now live in Toronto with my partner Myra & our cat Petit.
 
 After 30 years of experience living on this planet, I have now resigned to the fact that my brain works differently from anyone's I have ever met. I identify most closely with AuDHD folks but still observe significant further divergence (which from what I can gather can be expected: divergent folks are not all divergent in the same direction).
@@ -24,7 +22,8 @@ I have thus, obviously, been relatively very unhappy for most of my life.
 
 However, thanks to the priviledge of time (and many hot baths), I believe that I have now come out the other side with various observations and conclusions about what I think are somewhat universal problems.
 
-# Pursuit of Happiness (Nightmare) - Kid Cudi
+---
+---
 
 If I had to summarize human behaviour (and that of many other earthly beings) in one sentence, I would say that all of us, no exception, are both 1) trying to feel good & 2) trying not to feel bad.
 

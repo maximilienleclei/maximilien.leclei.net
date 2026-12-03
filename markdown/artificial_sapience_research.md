@@ -1,4 +1,4 @@
-I believe we have enough artificial intelligence at this point in time, and not enough of the other beautiful concepts that make up humans: wisdom, understanding, etc. You can find my humble attempt at restoring that balance over at https://codeberg.org/maximilienleclei/artificial_sapience_research
+I believe we have enough artificial intelligence at this point in time, and not enough of the other beautiful concepts that make up human beings: wisdom, understanding, etc. You can find my humble attempt at restoring that balance over at https://codeberg.org/maximilienleclei/artificial_sapience_research
 
 ---
 

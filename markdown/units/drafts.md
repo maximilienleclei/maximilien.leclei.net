@@ -21,11 +21,16 @@ Realistically we won’t fully eliminate toe-stepping this way. In some possible
 # On the mismatch between intention and reception
 
 I find that there are often large mismatches between intention and reception. It's very complex because we all know there is a difference between what we want and what we need.
+
 But as you get to know people better, you understand them better. You understand what they want, what they need, and you can fine-tune the love you give them in the way they want to receive it.
+
 It is impractical to get to know everyone like you get to know the people close to you. The best you can do is make assumptions given the data you have.
+
 ---
-I would now like to give a concrete example. I have found that in Toronto, people more rarely engage in small talk than in other cities that I have been to. 
-For instance, in Toronto, it seems to me that people generally do not like small talk in settings where people in Paris. I personally have a small social battery so this works out well for me. However, there are also people that do. The way I currently see it, I have found the optimal strategy to generally be to not start small talk unless the person starts it first. I of course have exceptions to that rule, e.g. when I believe there are strong signs that the person wants to talk but is too shy to. 
+
+I would now like to give a concrete example. I have found that in Toronto, people more rarely engage in small talk than in other cities that I have been to.
+
+For instance, in Toronto, it seems to me that people generally do not like small talk in settings where people in Paris. I personally have a small social battery so this works out well for me. However, there are also people here that do like small talk. The way I currently see it, I have found the optimal strategy to generally be to not start small talk unless the person starts it first. I of course have exceptions to that rule, e.g. when I believe there are strong signs that the person wants to talk but is too shy to. 
 
 # Loving the way you think is right vs the way they want it
 

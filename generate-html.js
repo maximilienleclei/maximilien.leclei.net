@@ -14,6 +14,7 @@ const md = new MarkdownIt({
 const MARKDOWN_DIR = 'markdown';
 const UNITS_DIR = path.join(MARKDOWN_DIR, 'units');
 const RESEARCH_FILE = path.join(MARKDOWN_DIR, 'artificial_sapience_research.md');
+const SETUP_FILE = path.join(MARKDOWN_DIR, 'setup.md');
 
 // Helper: Read markdown file
 function readMarkdown(filepath) {
@@ -65,6 +66,7 @@ function generateHeader(iconPath = '') {
             <nav class="header-nav">
                 <ul>
                     <li><a href="/">Home</a></li>
+                    <li><a href="/setup.html">Personal Computers Setup</a></li>
                     <li><a href="/artificial_sapience_research.html">Artificial Sapience Research</a></li>
                     <li><a href="https://pro.maximilien.leclei.net" target="_blank" rel="noopener noreferrer">Professional Site</a></li>
                 </ul>
@@ -233,6 +235,24 @@ ${researchHTML}        </article>`;
   console.log('✓ Generated artificial_sapience_research.html');
 }
 
+// Generate Personal Computers Setup page
+function generateSetupPage() {
+  console.log('Generating setup page...');
+
+  const setupMd = readMarkdown(SETUP_FILE);
+  const setupHTML = markdownToHTML(setupMd);
+  const content = `        <article class="tech-approach">
+${setupHTML}        </article>`;
+
+  const html = generateHTMLPage(content, {
+    title: 'Personal Computers Setup - Maximilien Le Cleï',
+    description: 'Personal Computers Setup'
+  });
+
+  fs.writeFileSync('setup.html', html);
+  console.log('✓ Generated setup.html');
+}
+
 function main() {
   console.log('Starting HTML generation from markdown...\n');
 
@@ -243,6 +263,7 @@ function main() {
   console.log(`Found ${unitFiles.length} units\n`);
 
   generateHomepage(unitFiles);
+  generateSetupPage();
   generateResearchPage();
 
   console.log('\n✅ All HTML files generated successfully!');

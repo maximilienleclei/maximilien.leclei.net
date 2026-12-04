@@ -264,6 +264,24 @@ main {
   color: #e0e0e0;
 }
 
+.tech-approach ul,
+.tech-approach ol {
+  margin: 0 0 15px 1.5em;
+  color: #e0e0e0;
+}
+
+.tech-approach li {
+  margin-bottom: 6px;
+}
+
+.tech-approach code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+  background-color: #1a1a1a;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
 .tech-approach a {
   color: #6b9bd1;
   text-decoration: underline;

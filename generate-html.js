@@ -185,7 +185,7 @@ function generateHomepage(unitFiles) {
       markdown: readMarkdown(path.join(UNITS_DIR, file))
     }))
     .filter(unit => unit.num > 0)
-    .sort((a, b) => b.num - a.num);
+    .sort((a, b) => a.num - b.num);
 
   const unitPostsHTML = sortedUnits.map((unit, index) => {
     const title = extractTitle(unit.markdown);
@@ -197,13 +197,29 @@ function generateHomepage(unitFiles) {
                 <h2><a href="/#${unit.num}" class="blog-post-title">${title}</a></h2>
                 <div class="blog-content">
 ${contentWithoutTitle}                </div>
+                <a href="#contents" class="back-to-contents">↑ Units</a>
             </article>
 
 ${separator}`;
   }).join('');
 
+  const tocHTML = sortedUnits.map(unit => {
+    const title = extractTitle(unit.markdown);
+    const m = title.match(/^(\d+)\.\s*(.*)$/);
+    const label = m
+      ? `<span class="toc-num">${m[1]}</span><span class="toc-title">${m[2]}</span>`
+      : `<span class="toc-title">${title}</span>`;
+    return `                <li><a href="#${unit.num}">${label}</a></li>\n`;
+  }).join('');
+
   const content = `        <section class="introduction">
 ${introHTML}        </section>
+
+        <nav class="unit-toc" id="contents">
+            <h2>Units</h2>
+            <ul>
+${tocHTML}            </ul>
+        </nav>
 
         <section class="blog-posts" id="units">
 ${unitPostsHTML}        </section>`;

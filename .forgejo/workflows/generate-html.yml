@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "Forgejo Actions"
           git config user.email "forgejo-actions@codeberg.org"
-          git add -A -- index.html artificial_sapience_research.html technological_approach.html blog/
+          git add -A -- index.html setup.html artificial_sapience_research.html technological_approach.html blog/
           if git diff --cached --quiet; then
             exit 0
           fi
@@ -66,7 +66,7 @@ jobs:
         run: |
           rm -rf _site
           mkdir -p _site
-          cp CNAME index.html artificial_sapience_research.html technological_approach.html styles.css image.png _site/
+          cp CNAME index.html setup.html artificial_sapience_research.html technological_approach.html styles.css image.png _site/
           cp -R blog _site/blog
 
       - name: Deploy to Codeberg Pages

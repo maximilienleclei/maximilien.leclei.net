@@ -111,9 +111,14 @@ h1 {
 .social-link {
   display: flex;
   align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: #404040;
+  border-radius: 50%;
   text-decoration: none;
   color: #ffffff;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease;
 }
 
 .social-link:hover {
@@ -122,21 +127,22 @@ h1 {
 }
 
 .social-link svg {
-  width: 48px;
-  height: 48px;
-  padding: 12px;
-  background-color: #404040;
-  border-radius: 50%;
+  width: 24px;
+  height: 24px;
   fill: #ffffff;
-  transition: background-color 0.2s ease;
 }
 
-.instagram-link svg,
-.bluesky-link svg {
-  padding: 14px;
+.instagram-link svg {
+  width: 20px;
+  height: 20px;
 }
 
-.social-link:hover svg {
+.threads-link svg {
+  width: 28.8px;
+  height: 28.8px;
+}
+
+.social-link:hover {
   background-color: #505050;
 }
 
@@ -305,15 +311,24 @@ main {
     padding: 15px;
   }
 
-  .social-link svg {
+  .social-link {
     width: 40px;
     height: 40px;
-    padding: 10px;
   }
 
-  .instagram-link svg,
-  .bluesky-link svg {
-    padding: 12px;
+  .social-link svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .instagram-link svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .threads-link svg {
+    width: 24px;
+    height: 24px;
   }
 
   main {

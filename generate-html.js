@@ -67,6 +67,7 @@ function generateHeader(iconPath = '') {
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/setup.html">Personal Computers Setup</a></li>
+                    <li><a href="https://codeberg.org/maximilienleclei/neo_together" target="_blank" rel="noopener noreferrer">Together Again</a></li>
                     <li><a href="/artificial_sapience_research.html">Artificial Sapience Research</a></li>
                     <li><a href="https://pro.maximilien.leclei.net" target="_blank" rel="noopener noreferrer">Professional Site</a></li>
                 </ul>

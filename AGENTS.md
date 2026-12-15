@@ -93,7 +93,7 @@ The homepage and table of contents pick it up automatically. Each unit is linkab
 4. Add the HTML file to both lists in the workflow
 
 ### Change navigation or social links
-Edit `generateHeader()` or `generateSocialLinks()` in `generate-html.js`, then rebuild: these appear on every generated page. Social links are in alphabetical order by name.
+Edit `generateHeader()` or `generateSocialLinks()` in `generate-html.js`, then rebuild: these appear on every generated page. Social links are grouped by purpose, in one continuous row: code (Codeberg, GitHub), then social and contact (Bluesky to Discord), then support (Liberapay, Ko-fi, Bitcoin).
 
 ## Markdown Post-Processing
 

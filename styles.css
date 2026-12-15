@@ -368,6 +368,23 @@ html {
   text-decoration-color: #ffffff;
 }
 
+/* Bitcoin page: the QR code needs a white margin to be scannable on black */
+.bitcoin-qr {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  margin: 0 auto 20px;
+  padding: 32px;
+  background-color: #ffffff;
+}
+
+.bitcoin-address {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
 /* Responsive design */
 @media (max-width: 768px) {
   header {

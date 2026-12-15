@@ -6,7 +6,7 @@ Personal website of Maximilien Le Cleï (always spelled with ï), live at https:
 
 - Static HTML generated from markdown by a small Node.js script
 - The homepage shows an introduction, a "Units" table of contents, and every unit in full (philosophy, unconditional universal love)
-- Two further pages: Personal Computers Setup and Artificial Sapience Research
+- Three further pages: Personal Computers Setup, Artificial Sapience Research, and Bitcoin (linked from the social icons, not the navigation)
 - Dark theme, no client-side JavaScript
 
 
@@ -32,14 +32,16 @@ The build must never change the author's words. markdown-it only adds tags; `typ
 - `markdown/units/drafts.md`: unpublished drafts, ignored by the build (but visible in the repo)
 - `markdown/setup.md`: Personal Computers Setup page
 - `markdown/artificial_sapience_research.md`: Artificial Sapience Research page
+- `markdown/bitcoin.md`: Bitcoin page (QR code and address)
 - `generate-html.js`: build script, including the page template, navigation and social links
 - `styles.css`: all styling
 - `image.png`: profile photo and favicon (keep the filename)
+- `BTC.png`: QR code of the Bitcoin address. It has no margin of its own; `styles.css` adds the white one it needs to be scannable
 - `CNAME`: custom domain
 - `.forgejo/workflows/generate-html.yml`: build and deploy workflow
 
 ### Generated (never edit by hand)
-- `index.html`, `setup.html`, `artificial_sapience_research.html`
+- `index.html`, `setup.html`, `bitcoin.html`, `artificial_sapience_research.html`
 
 ### Legacy
 - `blog/01.html` to `blog/10.html` and `technological_approach.html` come from an earlier version of the site. The build no longer generates them and the current navigation doesn't link to them, but the workflow still deploys them, so their old URLs work. They keep the old text and navigation.
@@ -63,7 +65,7 @@ After building, check that `git diff` on the generated HTML shows only the inten
 
 ## Deployment
 
-Pushing to `main` runs the Forgejo Actions workflow when the push touches `markdown/**`, `generate-html.js`, `styles.css`, `image.png`, `CNAME`, `package.json`, `package-lock.json` or the workflow itself. It can also be started manually. The workflow:
+Pushing to `main` runs the Forgejo Actions workflow when the push touches `markdown/**`, `generate-html.js`, `styles.css`, `image.png`, `BTC.png`, `CNAME`, `package.json`, `package-lock.json` or the workflow itself. It can also be started manually. The workflow:
 
 1. Regenerates the HTML
 2. Commits it back to `main` with `[skip ci]` if it differs from what was pushed, so pull before starting new work

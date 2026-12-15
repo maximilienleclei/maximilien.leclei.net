@@ -6,7 +6,7 @@ I owe most of what makes my life great to these two: my knowledge, my job, many 
 
 A couple of years ago I started realizing, like many of us, that this world was changing, becoming more hostile.
 
-Certain entities, for the sake of their own survival (understandably), started using what we semi-willingly traded with them against us: our behaviour patterns to make us addicted, our desire for comfort to box us in, our limited options to make us scared of getting banned, and our innate fascination with conflict to transform online discourse from a place where we uplifted each other to a place where we now so often put each other down.
+Certain entities, for the sake of their own survival (understandably), started using what we (semi-willingly) exchanged with them against us: our behaviour patterns to make us addicted, our desire for comfort to box us in, our limited options to make us scared of getting banned, and our innate fascination with conflict to transform online discourse from a place where we uplifted each other to a place where we now so often put each other down.
 
 The wolves I ran away from in the physical world infiltrated my digital world.
 

@@ -368,7 +368,52 @@ html {
   text-decoration-color: #ffffff;
 }
 
-/* Bitcoin page: the QR code needs a white margin to be scannable on black */
+/* Social icons that open a popup are buttons */
+button.social-link {
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Popup (native popover) */
+.popup {
+  box-sizing: border-box;
+  width: 440px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 32px);
+  margin: auto;
+  padding: 56px 24px 16px;
+  overflow: auto;
+  background-color: #000000;
+  color: #e0e0e0;
+  border: 1px solid #333;
+  border-radius: 8px;
+}
+
+.popup::backdrop {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.popup-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #ffffff;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.popup-close:hover {
+  color: #aaaaaa;
+}
+
+/* Bitcoin page and popup: the QR code needs a white margin to be scannable on black */
 .bitcoin-qr {
   display: block;
   box-sizing: border-box;

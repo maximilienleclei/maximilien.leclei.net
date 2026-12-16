@@ -6,7 +6,7 @@ Personal website of Maximilien Le Cleï (always spelled with ï), live at https:
 
 - Static HTML generated from markdown by a small Node.js script
 - The homepage shows an introduction, a "Units" table of contents, and every unit in full (philosophy, unconditional universal love)
-- Three further pages: Personal Computers Setup, Artificial Sapience Research, and Bitcoin (linked from the social icons, not the navigation)
+- Three further pages: Personal Computers Setup, Artificial Sapience Research, and Bitcoin (not in the navigation; the Bitcoin icon shows the same content in a popup)
 - Dark theme, no client-side JavaScript
 
 
@@ -32,7 +32,7 @@ The build must never change the author's words. markdown-it only adds tags; `typ
 - `markdown/units/drafts.md`: unpublished drafts, ignored by the build (but visible in the repo)
 - `markdown/setup.md`: Personal Computers Setup page
 - `markdown/artificial_sapience_research.md`: Artificial Sapience Research page
-- `markdown/bitcoin.md`: Bitcoin page (QR code and address)
+- `markdown/bitcoin.md`: QR code and address, used by both the Bitcoin popup (a native HTML popover, no JavaScript) and `bitcoin.html`
 - `generate-html.js`: build script, including the page template, navigation and social links
 - `styles.css`: all styling
 - `image/image.png`: profile photo and favicon (keep the filename)

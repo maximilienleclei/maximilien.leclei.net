@@ -8,8 +8,7 @@ on:
       - markdown/**
       - generate-html.js
       - styles.css
-      - image.png
-      - BTC.png
+      - image/**
       - CNAME
       - package.json
       - package-lock.json
@@ -47,7 +46,7 @@ jobs:
 
           git fetch origin main
           if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ] \
-            && git diff --quiet HEAD origin/main -- markdown/ generate-html.js styles.css image.png BTC.png CNAME package.json package-lock.json; then
+            && git diff --quiet HEAD origin/main -- markdown/ generate-html.js styles.css image/ CNAME package.json package-lock.json; then
             echo "Another run already generated HTML for this source."
             exit 0
           fi
@@ -56,7 +55,7 @@ jobs:
           if ! git push "https://x-access-token:${FORGEJO_TOKEN}@codeberg.org/maximilienleclei/maximilien.leclei.net.git" HEAD:main; then
             git fetch origin main
             if [ "$(git rev-parse HEAD^1)" != "$(git rev-parse origin/main)" ] \
-              && git diff --quiet HEAD^1 origin/main -- markdown/ generate-html.js styles.css image.png BTC.png CNAME package.json package-lock.json; then
+              && git diff --quiet HEAD^1 origin/main -- markdown/ generate-html.js styles.css image/ CNAME package.json package-lock.json; then
               echo "Another run won the generated-HTML push race."
               exit 0
             fi
@@ -67,8 +66,9 @@ jobs:
         run: |
           rm -rf _site
           mkdir -p _site
-          cp CNAME index.html setup.html bitcoin.html artificial_sapience_research.html technological_approach.html styles.css image.png BTC.png _site/
+          cp CNAME index.html setup.html bitcoin.html artificial_sapience_research.html technological_approach.html styles.css _site/
           cp -R blog _site/blog
+          cp -R image _site/image
 
       - name: Deploy to Codeberg Pages
         uses: https://codeberg.org/git-pages/action@v2

@@ -35,8 +35,8 @@ The build must never change the author's words. markdown-it only adds tags; `typ
 - `markdown/bitcoin.md`: Bitcoin page (QR code and address)
 - `generate-html.js`: build script, including the page template, navigation and social links
 - `styles.css`: all styling
-- `image.png`: profile photo and favicon (keep the filename)
-- `BTC.png`: QR code of the Bitcoin address. It has no margin of its own; `styles.css` adds the white one it needs to be scannable
+- `image/image.png`: profile photo and favicon (keep the filename)
+- `image/BTC.png`: QR code of the Bitcoin address. It has no margin of its own; `styles.css` adds the white one it needs to be scannable
 - `CNAME`: custom domain
 - `.forgejo/workflows/generate-html.yml`: build and deploy workflow
 
@@ -65,7 +65,7 @@ After building, check that `git diff` on the generated HTML shows only the inten
 
 ## Deployment
 
-Pushing to `main` runs the Forgejo Actions workflow when the push touches `markdown/**`, `generate-html.js`, `styles.css`, `image.png`, `BTC.png`, `CNAME`, `package.json`, `package-lock.json` or the workflow itself. It can also be started manually. The workflow:
+Pushing to `main` runs the Forgejo Actions workflow when the push touches `markdown/**`, `generate-html.js`, `styles.css`, `image/**`, `CNAME`, `package.json`, `package-lock.json` or the workflow itself. It can also be started manually. The workflow:
 
 1. Regenerates the HTML
 2. Commits it back to `main` with `[skip ci]` if it differs from what was pushed, so pull before starting new work

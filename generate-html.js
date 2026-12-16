@@ -58,7 +58,7 @@ function generateHeader(iconPath = '') {
   return `    <header>
         <div class="header-container">
             <div class="header-left">
-                <img src="${iconPath}image.png" alt="Maximilien Le Cleï" class="profile-photo">
+                <img src="${iconPath}image/image.png" alt="Maximilien Le Cleï" class="profile-photo">
                 <div class="header-identity">
                     <h1>Maximilien Le Cleï</h1>
                     <div class="header-email">maximilien [at] leclei [dot] net</div>
@@ -179,7 +179,7 @@ function generateHTMLPage(content, metadata) {
     <meta name="description" content="${description}">
     <meta name="author" content="Maximilien Le Cleï">
     <title>${title}</title>
-    <link rel="icon" type="image/png" href="${iconPath}image.png">
+    <link rel="icon" type="image/png" href="${iconPath}image/image.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">

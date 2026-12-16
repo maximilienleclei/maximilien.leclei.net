@@ -33,10 +33,12 @@ The build must never change the author's words. markdown-it only adds tags; `typ
 - `markdown/setup.md`: Personal Computers Setup page
 - `markdown/artificial_sapience_research.md`: Artificial Sapience Research page
 - `markdown/bitcoin.md`: QR code and address, used by both the Bitcoin popup (a native HTML popover, no JavaScript) and `bitcoin.html`
+- `markdown/signal.md`, `markdown/wechat.md`: QR code and link shown in the Signal and WeChat popups
 - `generate-html.js`: build script, including the page template, navigation and social links
 - `styles.css`: all styling
 - `image/image.png`: profile photo and favicon (keep the filename)
 - `image/BTC.png`: QR code of the Bitcoin address. It has no margin of its own; `styles.css` adds the white one it needs to be scannable
+- `image/Signal.png`, `image/WeChat.png`: contact QR codes, white margin included. `Signal.png` encodes the link in `markdown/signal.md`, so regenerate it if that link changes
 - `CNAME`: custom domain
 - `.forgejo/workflows/generate-html.yml`: build and deploy workflow
 
@@ -93,7 +95,7 @@ The homepage and table of contents pick it up automatically. Each unit is linkab
 4. Add the HTML file to both lists in the workflow
 
 ### Change navigation or social links
-Edit `generateHeader()` or `generateSocialLinks()` in `generate-html.js`, then rebuild: these appear on every generated page. Social links are grouped by purpose, in one continuous row: code (Codeberg, GitHub), then social and contact (Bluesky to Signal), then support (Liberapay, Ko-fi, Bitcoin).
+Edit `generateHeader()` or `generateSocialLinks()` in `generate-html.js`, then rebuild: these appear on every generated page. Social links are grouped by purpose, in one continuous row: code (Codeberg, GitHub), then social and contact (Bluesky to WeChat), then support (Liberapay, Ko-fi, Bitcoin).
 
 ## Markdown Post-Processing
 

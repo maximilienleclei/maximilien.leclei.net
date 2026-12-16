@@ -413,19 +413,23 @@ button.social-link {
   color: #aaaaaa;
 }
 
-/* Bitcoin page and popup: the QR code needs a white margin to be scannable on black */
-.bitcoin-qr {
+/* QR codes in popups and on the Bitcoin page */
+.qr-code {
   display: block;
   box-sizing: border-box;
   width: 100%;
   max-width: 320px;
   height: auto;
   margin: 0 auto 20px;
+}
+
+/* BTC.png has no margin of its own and needs a white one to be scannable on black */
+.bitcoin-qr {
   padding: 32px;
   background-color: #ffffff;
 }
 
-.bitcoin-address {
+.qr-text {
   text-align: center;
   overflow-wrap: anywhere;
 }

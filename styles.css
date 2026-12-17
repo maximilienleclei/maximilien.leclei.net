@@ -132,16 +132,6 @@ h1 {
   fill: #ffffff;
 }
 
-.instagram-link svg {
-  width: 20px;
-  height: 20px;
-}
-
-.threads-link svg {
-  width: 28.8px;
-  height: 28.8px;
-}
-
 .social-link:hover {
   background-color: #505050;
 }
@@ -368,72 +358,6 @@ html {
   text-decoration-color: #ffffff;
 }
 
-/* Social icons that open a popup are buttons */
-button.social-link {
-  border: none;
-  padding: 0;
-  cursor: pointer;
-}
-
-/* Popup (native popover) */
-.popup {
-  box-sizing: border-box;
-  width: 440px;
-  max-width: calc(100vw - 32px);
-  max-height: calc(100vh - 32px);
-  margin: auto;
-  padding: 56px 24px 16px;
-  overflow: auto;
-  background-color: #000000;
-  color: #e0e0e0;
-  border: 1px solid #333;
-  border-radius: 8px;
-}
-
-.popup::backdrop {
-  background-color: rgba(0, 0, 0, 0.7);
-}
-
-.popup-close {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  border: none;
-  background: none;
-  color: #ffffff;
-  font-size: 28px;
-  line-height: 1;
-  cursor: pointer;
-}
-
-.popup-close:hover {
-  color: #aaaaaa;
-}
-
-/* QR codes in popups and on the Bitcoin page */
-.qr-code {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 320px;
-  height: auto;
-  margin: 0 auto 20px;
-}
-
-/* BTC.png has no margin of its own and needs a white one to be scannable on black */
-.bitcoin-qr {
-  padding: 32px;
-  background-color: #ffffff;
-}
-
-.qr-text {
-  text-align: center;
-  overflow-wrap: anywhere;
-}
-
 /* Responsive design */
 @media (max-width: 768px) {
   header {
@@ -479,16 +403,6 @@ button.social-link {
   .social-link svg {
     width: 20px;
     height: 20px;
-  }
-
-  .instagram-link svg {
-    width: 16px;
-    height: 16px;
-  }
-
-  .threads-link svg {
-    width: 24px;
-    height: 24px;
   }
 
   main {

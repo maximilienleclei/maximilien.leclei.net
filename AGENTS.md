@@ -6,7 +6,7 @@ Personal website of Maximilien Le Cleï (always spelled with ï), live at https:
 
 - Static HTML generated from markdown by a small Node.js script
 - The homepage shows an introduction, a "Units" table of contents, and every unit in full (philosophy, unconditional universal love)
-- Three further pages: Personal Computers Setup, Artificial Sapience Research, and Bitcoin (not in the navigation; the Bitcoin icon shows the same content in a popup)
+- Two further pages: Personal Computers Setup and Artificial Sapience Research
 - Dark theme, no client-side JavaScript
 
 
@@ -32,21 +32,17 @@ The build must never change the author's words. markdown-it only adds tags; `typ
 - `markdown/units/drafts.md`: unpublished drafts, ignored by the build (but visible in the repo)
 - `markdown/setup.md`: Personal Computers Setup page
 - `markdown/artificial_sapience_research.md`: Artificial Sapience Research page
-- `markdown/bitcoin.md`: QR code and address, used by both the Bitcoin popup (a native HTML popover, no JavaScript) and `bitcoin.html`
-- `markdown/signal.md`, `markdown/wechat.md`: QR code and link shown in the Signal and WeChat popups
 - `generate-html.js`: build script, including the page template, navigation and social links
 - `styles.css`: all styling
 - `image/image.png`: profile photo and favicon (keep the filename)
-- `image/BTC.png`: QR code of the Bitcoin address. It has no margin of its own; `styles.css` adds the white one it needs to be scannable
-- `image/Signal.png`, `image/WeChat.png`: contact QR codes, white margin included. `Signal.png` encodes the link in `markdown/signal.md`, so regenerate it if that link changes
 - `CNAME`: custom domain
 - `.forgejo/workflows/generate-html.yml`: build and deploy workflow
 
 ### Generated (never edit by hand)
-- `index.html`, `setup.html`, `bitcoin.html`, `artificial_sapience_research.html`
+- `index.html`, `setup.html`, `artificial_sapience_research.html`
 
 ### Legacy
-- `blog/01.html` to `blog/10.html` and `technological_approach.html` come from an earlier version of the site. The build no longer generates them and the current navigation doesn't link to them, but the workflow still deploys them, so their old URLs work. They keep the old text and navigation.
+- `blog/01.html` to `blog/10.html` and `technological_approach.html` come from an earlier version of the site. The build no longer generates them and the current navigation doesn't link to them, but the workflow still deploys them, so their old URLs work. They keep the old text and navigation, without social links.
 
 ## Build
 
@@ -95,7 +91,7 @@ The homepage and table of contents pick it up automatically. Each unit is linkab
 4. Add the HTML file to both lists in the workflow
 
 ### Change navigation or social links
-Edit `generateHeader()` or `generateSocialLinks()` in `generate-html.js`, then rebuild: these appear on every generated page. Social links are grouped by purpose, in one continuous row: code (Codeberg, GitHub), then social and contact (Bluesky to WeChat), then support (Liberapay, Ko-fi, Bitcoin).
+Edit `generateHeader()` or `generateSocialLinks()` in `generate-html.js`, then rebuild: these appear on every generated page. Social links are in alphabetical order by name, ignoring case.
 
 ## Markdown Post-Processing
 
